@@ -1,0 +1,10 @@
+name = "pakresto-erp"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "dist"
+
+# Connect the Schema provided in schema.sql to Cloudflare D1
+# Run `npx wrangler d1 create pakresto-db` to generate these IDs
+[[d1_databases]]
+binding = "DB"
+database_name = "pakresto-db"
+database_id = "259c46d0-573d-4861-99fc-1e83dedbf52e"
